@@ -16,7 +16,7 @@
 ---
 
 ### 🧩 Projects
-- 🛠️ **RexCore - Vulkan Game Engine (WIP)** — personal project meant to become a foundation for learning and improving as a programmer.
+- 🛠️ **[RexCore](https://github.com/AlexandruDanielBarbu/RexCore) - Vulkan Game Engine (WIP)** — personal project meant to become a foundation for learning and improving as a programmer.
 
 ---
 
