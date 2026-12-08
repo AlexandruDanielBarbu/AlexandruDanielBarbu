@@ -27,6 +27,7 @@ I build real-time rendering systems in C++ and Vulkan, and I'm working toward a 
 - [x] Textured 3D model rendering with depth buffering
 - [x] Loading a scene into the engine
 - [x] Loading an object with multiple textures into the scene
+- [ ] Urgent: Code refactoring
 - [ ] Next: Ligting and material structure
 
 **Outside the screen**
